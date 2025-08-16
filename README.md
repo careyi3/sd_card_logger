@@ -4,7 +4,7 @@ This is an example sd card data logger example written using the [STM32 Rust HAL
 
 This is a stand alone example to demonstrate the usage of the `fat32rs` library.
 
-This code was written to target an `STM32F411CEU`
+This code was written to target an `STM32F411CEU`.
 
 ## Set Up
 
