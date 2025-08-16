@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "probe-rs-debug",
+      "request": "launch",
+      "name": "Debug",
+      "flashingConfig": {
+        "flashingEnabled": true,
+      },
+      "chip": "STM32F411CEUx",
+      "coreConfigs": [
+        {
+          "programBinary": "./target/thumbv7em-none-eabihf/debug/sd_card_logger",
+          "rttEnabled": true,
+          "rttChannelFormats": [
+            {
+              "channelNumber": 0,
+              "dataFormat": "String",
+              "showTimestamps": true
+            },
+            {
+              "channelNumber": 1,
+              "dataFormat": "BinaryLE"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
